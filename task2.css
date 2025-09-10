@@ -1,0 +1,60 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+body{
+background-color: #6fa8dc;
+}
+.formdiv
+{
+    width:500px;
+    padding:30px;
+    
+    margin: 10px auto;
+    /* border:1px solid black;
+    border-radius:4px; */
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(101, 42, 42, 0.25);
+    border-radius: 5px;
+    
+}
+form{
+    
+    /* display:flex;
+    flex-direction: column; */
+    background-color: white;
+    
+}
+input[type="text"],input[type="email"],input[type="number"],select
+{
+    width:400px;
+    height:30px;
+    padding:4px;
+    /* margin:10px; */
+    margin-bottom: 10px;;
+}
+textarea
+   {
+     resize: both;
+    width: 300px;
+    height: 100px;
+    padding: 10px;
+  }
+  button
+  {
+    width:400px;
+    height:40px;
+    background-color:#6fa8dc;
+   border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    
+  }
+  h2{
+     width:500px;
+     margin: auto;
+     margin-top: 40px; 
+     text-align: center; 
+  }
